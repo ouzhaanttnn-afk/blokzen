@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blokzen — Gizlilik / Privacy</title>
+  <meta name="theme-color" content="#0b1a14">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1a14;
+      --text: #f6f0e1;
+      --muted: #9fb3a6;
+      --gold: #e3c27a;
+      --line: #22402f;
+      --warn: #f2a93b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      max-width: 68ch;
+      margin: 0 auto;
+      padding-block: max(20px, env(safe-area-inset-top, 0px)) 64px;
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+    .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .back { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 14px; }
+    .langs a { color: var(--muted); font-weight: 700; font-size: 14px; text-decoration: none; margin-left: 10px; }
+    .langs a[aria-current="true"] { color: var(--gold); }
+    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 34px; line-height: 1.2; margin: 0 0 4px; text-wrap: balance; }
+    h2 { font-size: 17px; margin: 28px 0 6px; color: var(--gold); }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 14px; }
+    mark { background: rgba(242, 169, 59, .2); color: var(--warn); padding: 0 3px; border-radius: 3px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    a { color: var(--gold); }
+    section[hidden] { display: none; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="bar">
+    <a class="back" href="./">← <span data-tr="Oyuna dön" data-en="Back to the game">Oyuna dön</span></a>
+    <nav class="langs"><a href="#tr" data-l="tr">Türkçe</a><a href="#en" data-l="en">English</a></nav>
+  </div>
+
+  <!-- ====================== TÜRKÇE ====================== -->
+  <section id="tr" lang="tr">
+    <h1>Blokzen Gizlilik Politikası ve Aydınlatma Metni</h1>
+    <p class="muted">Son güncelleme: 29 Kasım 2026</p>
+
+    <h2>1. Veri sorumlusu</h2>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve uygulanabildiği ölçüde AB Genel Veri Koruma Tüzüğü ("GDPR") kapsamında veri sorumlusu Oğuzhan Alper Tosun'dur. İletişim: <a href="mailto:studionostos.dev@gmail.com">studionostos.dev@gmail.com</a>.</p>
+
+    <h2>2. Özet</h2>
+    <ul>
+      <li>Hesap, ad, e-posta veya telefon istemiyoruz. Oyun ilerlemen yalnızca cihazında saklanır.</li>
+      <li>Oyun içi analitik kullanmıyoruz; oyun istatistiklerin bize gönderilmez.</li>
+      <li>Reklamlar Google AdMob ile gösterilir. Kişiselleştirilmiş reklam için Apple'ın izin penceresinde (App Tracking Transparency) ve gerekiyorsa Google'ın onay formunda ayrıca izin istenir.</li>
+      <li>Oyunun zorluğu hiçbir zaman reklam, harcama, ülke veya cihaz verisine göre ayarlanmaz.</li>
+    </ul>
+
+    <h2>3. Cihazında saklananlar (bize gönderilmez)</h2>
+    <p>Skorların, rekorun, seviyen, vitrinin, ayarların ve yarım kalan oyunun cihazındaki yerel depolamada tutulur. Bu veriler sunucularımıza gönderilmez. Uygulamayı silersen ya da Ayarlar → "İlerlemeyi sıfırla"yı seçersen silinir.</p>
+
+    <h2>4. Analitik</h2>
+    <p>Blokzen'de oyun içi analitik hizmeti kullanılmaz. Oyunu nasıl oynadığına dair veriler bize gönderilmez.</p>
+
+    <h2>5. Reklamlar (Google AdMob)</h2>
+    <p>Oyun ücretsizdir ve reklamlarla desteklenir. Reklamlar yalnızca iki oyun arasında ya da sen istediğinde ("İkinci şans") gösterilir. Reklam gösterimi için Google'ın AdMob hizmeti kullanılır; Google, reklamları sunmak, ölçmek ve kötüye kullanımı önlemek için cihaz bilgileri, IP adresinden türetilen yaklaşık konum, reklam etkileşimleri ve — yalnızca Apple'ın izin penceresinde izin verirsen — cihazın reklam kimliği (IDFA) gibi verileri işleyebilir.</p>
+    <ul>
+      <li><b>İzin vermezsen:</b> yine reklam görebilirsin ama kişiselleştirilmemiş olur; oyun aynı şekilde çalışır.</li>
+      <li><b>Avrupa Ekonomik Alanı, İngiltere ve İsviçre:</b> Google'ın onay formu (UMP) gösterilir. Tercihini Ayarlar → "Reklam gizlilik seçenekleri"nden değiştirebilirsin.</li>
+      <li>Reklamlar genel izleyici (G) içerik sınırıyla istenir.</li>
+      <li>Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+    <p><b>Hukuki sebep:</b> kişiselleştirilmiş reklamlar için açık rıza; reklamın gösterilmesi ve dolandırıcılığın önlenmesi için meşru menfaat. Google LLC'ye yapılan aktarım KVKK m.9 kapsamında yurt dışına aktarım niteliğindedir ve Google'ın reklam veri işleme koşulları çerçevesinde gerçekleştirilir.</p>
+
+    <h2>6. Paylaşım</h2>
+    <p>Skorunu paylaşmak istersen metin, cihazının kendi paylaşım menüsüyle senin seçtiğin uygulamaya gönderilir. Biz bu içeriği almayız.</p>
+
+    <h2>7. Çocuklar</h2>
+    <p>Blokzen genel izleyiciye yöneliktir ve 13 yaş altı çocuklara özel olarak tasarlanmamıştır. 13 yaş altı çocuklardan bilerek kişisel veri toplamayız.</p>
+
+    <h2>8. Haklarınız (KVKK m.11, GDPR m.15–22)</h2>
+    <p>Verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme, veri taşınabilirliği ve şikâyet hakkına sahipsin. Talepler için: <a href="mailto:studionostos.dev@gmail.com">studionostos.dev@gmail.com</a>.</p>
+
+    <h2>9. Değişiklikler</h2>
+    <p>Bu metni güncellediğimizde yukarıdaki tarihi değiştiririz. Önemli değişiklikleri oyun içinde de duyururuz.</p>
+  </section>
+
+  <!-- ====================== ENGLISH ====================== -->
+  <section id="en" lang="en">
+    <h1>Blokzen Privacy Policy</h1>
+    <p class="muted">Last updated: 29 November 2026</p>
+
+    <h2>1. Who we are</h2>
+    <p>The controller of your data under the Turkish Personal Data Protection Law (KVKK) and, where applicable, the EU General Data Protection Regulation (GDPR) is Oğuzhan Alper Tosun. Contact: <a href="mailto:studionostos.dev@gmail.com">studionostos.dev@gmail.com</a>.</p>
+
+    <h2>2. Summary</h2>
+    <ul>
+      <li>No account, name, email or phone number. Your progress stays on your device.</li>
+      <li>We do not use in-game analytics; your gameplay statistics are not sent to us.</li>
+      <li>Ads are served by Google AdMob. Personalized ads are only shown if you allow tracking in Apple's App Tracking Transparency prompt and, where required, in Google's consent form.</li>
+      <li>Difficulty is never adjusted based on ads, spending, country or device data.</li>
+    </ul>
+
+    <h2>3. Stored on your device (never sent to us)</h2>
+    <p>Your scores, best score, level, Showcase, settings and unfinished game are kept in local storage on your device. They are not sent to our servers and are deleted if you delete the app or choose Settings → "Reset progress".</p>
+
+    <h2>4. Analytics</h2>
+    <p>Blokzen does not use any in-game analytics service. Data about how you play is not sent to us.</p>
+
+    <h2>5. Advertising (Google AdMob)</h2>
+    <p>The game is free and supported by ads, shown only between games or when you ask for one ("Second chance"). Ads are served by Google AdMob. To serve and measure ads and prevent fraud, Google may process device information, approximate location derived from your IP address, ad interactions and — only if you allow it in Apple's prompt — your device's advertising identifier (IDFA).</p>
+    <ul>
+      <li><b>If you decline:</b> you may still see ads, but they are not personalized. The game works exactly the same.</li>
+      <li><b>EEA, UK and Switzerland:</b> Google's consent form (UMP) is shown. You can change your choice in Settings → "Ad privacy options".</li>
+      <li>Ads are requested with a general-audience (G) content rating.</li>
+      <li>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+
+    <h2>6. Sharing</h2>
+    <p>If you share your score, the text goes through your device's share sheet to the app you choose. We do not receive it.</p>
+
+    <h2>7. Children</h2>
+    <p>Blokzen is intended for a general audience and is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p>
+
+    <h2>8. Your rights</h2>
+    <p>You have the right to access, correct or delete your data, to object to processing, to data portability and to lodge a complaint with a supervisory authority. Contact: <a href="mailto:studionostos.dev@gmail.com">studionostos.dev@gmail.com</a>.</p>
+
+    <h2>9. Changes</h2>
+    <p>When we update this policy we change the date above and announce important changes in the game.</p>
+  </section>
+</main>
+<script>
+  // Dil: adresteki #tr / #en ya da cihaz dili; seçilmeyen bölüm gizlenir
+  (function () {
+    function show(l) {
+      document.getElementById('tr').hidden = l !== 'tr';
+      document.getElementById('en').hidden = l !== 'en';
+      document.documentElement.lang = l;
+      document.querySelectorAll('.langs a').forEach(function (a) { a.setAttribute('aria-current', a.dataset.l === l ? 'true' : 'false'); });
+      document.querySelectorAll('[data-tr]').forEach(function (el) { el.textContent = el.dataset[l]; });
+    }
+    function pick() {
+      var h = location.hash.replace('#', '');
+      if (h === 'tr' || h === 'en') return h;
+      var stored = null;
+      try { stored = localStorage.getItem('blokzen.lang'); } catch (e) { /* yoksay */ }
+      var l = stored || (navigator.language || 'en');
+      return /^tr/i.test(l) ? 'tr' : 'en';
+    }
+    show(pick());
+    window.addEventListener('hashchange', function () { show(pick()); });
+  })();
+</script>
+</body>
+</html>
